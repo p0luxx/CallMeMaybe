@@ -1,0 +1,23 @@
+[project]
+name = "call-me-maybe"
+version = "0.1.0"
+description = "Constrained decoding engine for reliable LLM function calling"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "accelerate",
+    "llm-sdk",
+    "numpy",
+    "pydantic",
+    "torch",
+    "transformers",
+]
+
+[dependency-groups]
+dev = [
+    "flake8",
+    "mypy",
+]
+
+[tool.uv.sources]
+llm-sdk = { path = "llm_sdk", editable = true }

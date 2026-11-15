@@ -1,0 +1,40 @@
+# ==========================================
+# Archivos y cachés de Python
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+
+# ==========================================
+# Entornos virtuales y gestores (uv)
+# ==========================================
+.venv/
+venv/
+env/
+
+# ==========================================
+# Herramientas de desarrollo y tipado
+# ==========================================
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# ==========================================
+# Reglas obligatorias del proyecto (PDF)
+# ==========================================
+# El evaluador generará esta carpeta; prohibido subirla al repo
+data/output/
+output/
+function_calling_results.json
+
+# ==========================================
+# Archivos de Sistema Operativo y Editores
+# ==========================================
+.DS_Store
+.vscode/
+.idea/
+*.swp
